@@ -1,4 +1,4 @@
-# Use this file to define custom IDs for sources and destinations in your workspace (https://hightouch.com/docs/extensions/git-sync#aliases). 
+# Use this file to define custom IDs for sources and destinations in your workspace (https://docs.hightouch.com/extensions/git-sync#aliases). 
 #
 # Alias files have the structure 
 # sources:
