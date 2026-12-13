@@ -25,4 +25,4 @@ schedule:
     interval:
       unit: hour
       quantity: 24
-schedulePaused: false
+schedulePaused: true
